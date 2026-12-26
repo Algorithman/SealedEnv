@@ -27,13 +27,7 @@ need C# 10** (records, and the emitted file uses a file-scoped namespace;
 C# 13**. Below a floor you get compiler errors in your carrier and the
 generated file — never silently-broken output.
 
-> 🚧 Work in progress — the build plan lives in [SealedEnv-PLAN.md](SealedEnv-PLAN.md).
-> Current status: **Phase 7 (release)** — packaging, CHANGELOG and the tag-driven
-> release job are wired (`git tag vX.Y.Z` → pack → NuGet push via trusted
-> publishing → GitHub release; no stored secrets). The packed nupkg is verified
-> end-to-end: installed into a scratch console app via `dotnet add package`,
-> generates and runs correctly. Changes since the last tag: see the
-> [CHANGELOG](CHANGELOG.md).
+
 
 ## Quickstart
 
